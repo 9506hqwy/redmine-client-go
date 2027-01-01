@@ -49,7 +49,7 @@ require (
 	github.com/kevinburke/ssh_config v1.6.0 // indirect
 	github.com/mattn/go-colorable v0.1.16 // indirect
 	github.com/mattn/go-isatty v0.0.24 // indirect
-	github.com/mgechev/revive v1.17.1 // indirect
+	github.com/mgechev/revive v1.18.0 // indirect
 	github.com/montanaflynn/stats v0.15.0 // indirect
 	github.com/oapi-codegen/oapi-codegen/v2 v2.9.0 // indirect
 	github.com/oasdiff/yaml v0.1.3 // indirect
@@ -67,7 +67,6 @@ require (
 	github.com/sergi/go-diff v1.4.5 // indirect
 	github.com/shogo82148/go-shuffle v1.1.1 // indirect
 	github.com/skeema/knownhosts v1.3.3 // indirect
-	github.com/spf13/afero v1.16.1 // indirect
 	github.com/spf13/cobra v1.10.2 // indirect
 	github.com/spf13/pflag v1.1.0 // indirect
 	github.com/theory/jsonpath v0.20.0 // indirect
